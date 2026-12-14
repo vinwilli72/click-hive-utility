@@ -18,6 +18,9 @@ WordPress utility plugin that enhances the admin dashboard with improved functio
 
 ## Changelog
 
+### 1.5.1
+- The Client Dashboard now fills the width of the admin screen instead of stopping at 1150px
+
 ### 1.5.0
 - Monthly Hours shows Included, Used and Remaining for each contract item. SEO, Ads Management and Consulting convert their monthly price to hours (SEO and Ads Management at $75/hr, Consulting at $150/hr). Hosting and Phone System show their price marked (fixed). Available stays a dollar budget: development time counts at $125/hr and website changes at $45/hr
 - Hours past an item's included hours spill into Available at that item's rate. Anything past Available, or all Available work when the contract has no Available budget, shows as an Overage row
