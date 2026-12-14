@@ -1,4 +1,4 @@
-.chm-dashboard{max-width:1150px;padding:20px;background:#fff;border-radius:8px;box-sizing:border-box}
+.chm-dashboard{padding:20px;background:#fff;border-radius:8px;box-sizing:border-box}
 .chm-dashboard .chm-logo{max-width:300px;max-height:120px;object-fit:contain;width:auto;height:auto}
 .chm-dashboard h2{margin-top:24px}.chm-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:14px;margin:20px 0}
 .chm-dashboard .chm-card{padding:18px;border:1px solid #dcdcde;border-radius:8px;background:#f6f7f7;box-sizing:border-box}
